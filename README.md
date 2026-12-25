@@ -2,7 +2,7 @@
 
 A web app for Vietnamese accounting offices to prepare, review and export financial statements and tax returns for their clients.
 
-This repository is an overview only. The source code is private.
+This repository is an overview. Source code: [nowornever1206/ledgerflow-office-source](https://github.com/nowornever1206/ledgerflow-office-source).
 
 **[Open the public demo](https://ledgerflow-thue.vercel.app)** (synthetic data only, draft rule sets: not for real filings)
 
